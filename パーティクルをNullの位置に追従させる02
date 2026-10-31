@@ -1,0 +1,19 @@
+// レイヤー名 : パーティクルヌルは合わせる必要がある
+
+// PositionX
+layer1 = thisComp.layer("パーティクルヌル");
+layer1Pos = layer1.toWorld(layer1.anchorPoint);
+layer1relPos = layer1Pos[0] - (thisComp.width / 2);
+layer1relPos / thisComp.width;
+
+//PositionY
+layer1 = thisComp.layer("パーティクルヌル")
+layer1Pos = layer1.toWorld(layer1.anchorPoint)
+layer1relPos = layer1Pos[1] - (thisComp.height / 2)
+layer1relPos / thisComp.width
+
+//PositionZ
+layer1 = thisComp.layer("パーティクルヌル")
+layer1Pos = layer1.toWorld(layer1.anchorPoint)
+layer1relPos = layer1Pos[2]
+layer1relPos / thisComp.width
