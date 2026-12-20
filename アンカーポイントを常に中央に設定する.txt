@@ -1,0 +1,8 @@
+// アンカーポイントに設定するエクスプレッション
+
+const rect = sourceRectAtTime(time, false);
+
+[
+    rect.left + rect.width / 2,
+    rect.top + rect.height / 2
+];
