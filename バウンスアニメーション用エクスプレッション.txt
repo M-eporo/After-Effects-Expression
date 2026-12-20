@@ -1,0 +1,13 @@
+// レイヤーをタイムライン上のどこに移動しても、レイヤーの開始位置を基準としてアニメーションが実行
+// Scale のエクスプレッション
+const t = Math.max(0, time - inPoint);
+// 1秒あたりの振動回数
+const freq = 3;
+// 振動が収まる速さ
+const decay = 6;
+
+const bounce =
+    1 - Math.exp(-decay * t) *
+    Math.cos(freq * 2 * Math.PI * t);
+
+value * bounce;
