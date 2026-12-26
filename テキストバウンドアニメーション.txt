@@ -1,0 +1,41 @@
+//duration 出現時間
+//amp バウンスの大きさ
+//freq 周波数
+//decay 減衰
+
+スケール
+duration = 0.2;
+amp = 0.65;
+freq = 2.5;
+decay = 4;
+
+t = time - inPoint;
+
+if (t < duration) {
+    s = easeOut(t, 0, duration, 0, 1);
+} else {
+    bt = t - duration;
+    s = 1 + amp * Math.sin(bt * freq * 2 * Math.PI)
+        * Math.exp(-decay * bt);
+}
+
+value * s;
+
+回転
+duration = 0.2;
+startAngle = -35;
+amp = 25;
+freq = 2.5;
+decay = 3.5;
+
+t = time - inPoint;
+
+if (t < duration) {
+    r = linear(t, 0, duration, startAngle, 0);
+} else {
+    bt = t - duration;
+    r = amp * Math.sin(bt * freq * 2 * Math.PI)
+        * Math.exp(-decay * bt);
+}
+
+value + r;
